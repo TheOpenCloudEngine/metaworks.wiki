@@ -13,9 +13,9 @@ ServiceMethod marks the annotated method could be invoked by metaworks framework
 
 Using MetaworksRemoteService.wrapReturn(..) 
 
-	@Group(name="new")
-        	@Order(2)
-        	@Face(displayName = "practice")
+        	import static org.metaworks.dwr.MetaworksRemoteService.*
+
+
         	@Available(condition = "metaworksContext.how == 'tree' && metaworksContext.where == 'navigator'")
         	@ServiceMethod(callByContent = true, inContextMenu = true, target = ServiceMethodContext.TARGET_APPEND)
         	public ModelResource newPractice() throws Exception {
