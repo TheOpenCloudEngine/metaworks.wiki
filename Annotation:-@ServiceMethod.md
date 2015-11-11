@@ -1,5 +1,5 @@
 # @ServiceMethod Annotation
-ServiceMethod marks the annotated method enables the method can be invoked by web UI interface.
+ServiceMethod marks the annotated method could be invoked by metaworks framework and will enables the method can be invoked by web UI interface.
 
 ## Options
 
