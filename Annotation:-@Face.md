@@ -1,4 +1,4 @@
-### # @Face Annotation
+# @Face Annotation
 
 Face annotation provides rendering hints such as EJS (Embedded Java Script) template or Face class.
 
