@@ -29,8 +29,11 @@ Face annotation provides rendering hints such as EJS (Embedded Java Script) temp
 
 		}
 
-* **Special Face Classes**
-- AllChildFacesAreIgnored.class will ignore Face options for all the child elements from the specified point
+## Special EJS Paths and Face Classes
+
+* **dwr/metaworks/genericfaces/CleanObjectFace** will render the object fields without the labels and title.
+* **Face.class** will override the Face class options to empty.
+* **AllChildFacesAreIgnored.class** will ignore Face options for all the child elements from the specified point
 
         public class ObjectInstance implements Serializable, ContextAware, BeanPropertyResolver {
         
