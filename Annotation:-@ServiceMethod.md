@@ -9,7 +9,7 @@ ServiceMethod marks the annotated method could be invoked by metaworks framework
 * **keyBinding** you can give some shortcut key mapping for this method. e.g. keyBinding="Enter"
 * **mouseBinding** 
 
-## Returning UI Objects without change in the method interface
+## Returning UI Objects without changing the method interface
 
 Using MetaworksRemoteService.wrapReturn(..) 
 
