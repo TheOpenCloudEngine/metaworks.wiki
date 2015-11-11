@@ -29,8 +29,8 @@ Face annotation provides rendering hints such as EJS (Embedded Java Script) temp
 
 		}
 
-* Special Face Classes
-**AllChildFacesAreIgnored.class** will ignore Face options for all the child elements from the specified point
+* **Special Face Classes**
+- AllChildFacesAreIgnored.class will ignore Face options for all the child elements from the specified point
 
         public class ObjectInstance implements Serializable, ContextAware, BeanPropertyResolver {
         
