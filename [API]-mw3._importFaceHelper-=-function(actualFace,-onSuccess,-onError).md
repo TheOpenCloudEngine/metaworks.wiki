@@ -1,4 +1,4 @@
-Import face helper (ejs.js) for given actualFace. If there's existing loaded face helper script already, this operation will be ignored. _This function doesn't create face helper instance. Just import the script only._
+Import face helper (ejs.js) for given actualFace. If there's existing loaded face helper script already, this operation will be ignored. _**This function doesn't create face helper instance.** Just import the script only._
 
 ## Parameters
 
