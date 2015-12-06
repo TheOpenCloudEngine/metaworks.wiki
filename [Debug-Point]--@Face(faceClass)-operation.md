@@ -11,4 +11,7 @@ Check whether the object returned from the server has _face_ property:
     ...
 
 If there are no _face_ property debug on MetaworksConverter.java and Find Usages on "_face_"
+
+If there _face_ property exists, but the value of that is not property, then check your Face class's implementation (especially setValueToFace()).
+
     
