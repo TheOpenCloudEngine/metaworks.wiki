@@ -105,6 +105,8 @@ public class TreeNode {
 </div>
 ```
 
+## TreeNode.ejs :  
+li 요소로 외부에 div 로 감싸지는 기본 메타웍스 로직을 타면 안됨. 그렇게 하기 위해서는 첫 라인에 <!--replace-->를 선언해준다.
 
 ```
 <!--replace-->
