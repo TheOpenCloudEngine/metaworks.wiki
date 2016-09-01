@@ -2,7 +2,7 @@ Welcome to the metaworks wiki!
 
 
 # 컴포넌트 만들기 샘플
-1. Chart
+1.[[Chart|WikiLink]]
 1. Tree
 1. Grid
 
