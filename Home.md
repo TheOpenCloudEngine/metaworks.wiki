@@ -5,6 +5,7 @@ Welcome to the metaworks wiki!
 1. 모델 (MDD, DDD) 를 옹호하는 POJO 기반 개발 프레임워크
 1. Javascript-Java 간 RPC (dwr 이용)
 1. 웹-서버간 IoC 컨테이너 (서버에서 클라이언트의 객체를 Autowire 해서 사용)
+1. 모델(Java)에서 기본 UI(html)와 Action(javascript) 생성
 1. ORM 프레임워크 (deprecated. rather use JPA)
 
 # 메타웍스3의 효과
