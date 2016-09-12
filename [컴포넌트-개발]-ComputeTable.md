@@ -5,16 +5,19 @@
 ```
 package com.abc.widget;
 
+import org.metaworks.ContextAware;
+import org.metaworks.MetaworksContext;
 import org.metaworks.annotation.Range;
 import org.metaworks.annotation.ServiceMethod;
 
+import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 
 /**
  * Created by jjy on 2016. 9. 1..
  */
-public class ComputeTable {
+public class ComputeTable implements ContextAware, Serializable{
 
    List<ComputeTableRow> computeTableRowList;
 
@@ -36,13 +39,35 @@ public class ComputeTable {
     }
 
 
+    MetaworksContext metaworksContext;
+        @Override
+        public MetaworksContext getMetaworksContext() {
+            return metaworksContext;
+        }
+        @Override
+        public void setMetaworksContext(MetaworksContext metaworksContext) {
+            this.metaworksContext = metaworksContext;
+        }
+
+
+
+
+
     @ServiceMethod(callByContent = true)
     public void addRow(){
+        setMetaworksContext(new MetaworksContext());
+        getMetaworksContext().setWhen(MetaworksContext.WHEN_EDIT);
+
         getComputeTableRowList().add(new ComputeTableRow());
     }
 }
 
 ```
+
+### Note
+1. Serializable 이 있어야 액티비티가 XStream 등에 의하여 저장될 때 문제 없이 Serialization 이 벌어진다.
+1. ContextAware 가 있어야 디자인 타임에서 EDIT 모드가 유지된다. 
+
 
 
 ## ComputeTableRow
@@ -56,11 +81,13 @@ import org.metaworks.annotation.Face;
 import org.metaworks.annotation.Range;
 import org.metaworks.annotation.ServiceMethod;
 
+import java.io.Serializable;
+
 /**
  * Created by jjy on 2016. 9. 1..
  */
 @Face(ejsPathForArray = "dwr/metaworks/genericfaces/CleanArrayFace.ejs")
-public class ComputeTableRow {
+public class ComputeTableRow implements Serializable{
 
     String column;
         public String getColumn() {
@@ -119,6 +146,13 @@ public class ComputeTableRow {
     public void refresh(){
 
         setFormula(getFunction() + "(" + getColumn() + ", " + getN() + ")");
+
+    }
+
+    @ServiceMethod(target=ServiceMethod.TARGET_SELF, eventBinding = EventContext.EVENT_CHANGE, bindingFor = "column", callByContent = true)
+    public void refresh_(){
+
+       refresh();
 
     }
 
