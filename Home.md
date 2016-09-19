@@ -22,10 +22,13 @@ Welcome to the metaworks wiki!
 1. Vaadin - Java Swing 수준의 이벤트 처리, 웹 UI 생성이 가능. 매우 파워풀한 UI 프레임워크임. 메타웍스는 본질적으로 UI 프레임워크라기 보다는 웹 UI 프레임워크들을 통합하는 것에 목적이 있는 단순한 프레임워크임.
 1. Meteor - Node.js 에서의 메타웍스3. 메타웍스는 Java 전용임.
 
-# 컴포넌트 만들기 샘플
+# 컴포넌트 통합 플랫폼으로 활용한 샘플
 1. [[Chart|메타웍스 컴포넌트 만들기]]
 1. [[Tree|[컴포넌트 개발] JsTree]]
 1. [[Grid|[컴포넌트 개발] ComputeTable]]
+
+# MDD 기반 개발 플랫폼을 활용한 샘플
+1. [[Tree|[MDD] Tree]]
 
 # 어노테이션 레퍼런스
 1. [[Face|Annotation: @Face]]
