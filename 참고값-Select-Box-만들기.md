@@ -17,6 +17,8 @@ selectBox.getSelected();
 
 # 동적 참조값을 얻어오는 SelectBox
 
+SelectBox.loadOptions 메서드는 option 값이 없을 때 Callback 되며 값을 동적으로 얻어오고자 할때 구현한.
+
 ```
 
 public class RoleSelectorFace extends SelectBox implements Face<Role>{
@@ -65,5 +67,33 @@ public class RoleSelectorFace extends SelectBox implements Face<Role>{
         setValueToFace(Role.forName(selected));
     }
 }
+
+```
+
+### [참고] SelectBox.ejs.js 의 loadOptions 호출 구조
+
+SelectBox html element 에 click event를 걸어서 option 값이 1개 이하이면 loadOptions 메서드를 서버로 호출 시도한다. 만약 메서드가 구현되어있지 않으면 무시된다.
+
+```
+
+var org_metaworks_component_SelectBox = function(objectId, className) {
+	this.objectId = objectId;
+	this.className = className;
+...
+	$(selectBoxId).bind('click', function(e){
+
+		var element = $(e.target);
+		var optionSize = element[0].length;
+
+		if(optionSize < 2){
+			var objectId = element[0].id.split("_")[1];
+			var obj = mw3.objects[objectId];
+
+			if(obj.loadOptions)
+				obj.loadOptions();
+		}
+
+	});
+};
 
 ```
