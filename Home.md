@@ -35,4 +35,4 @@ Welcome to the metaworks wiki!
 1. [[ServiceMethod|Annotation: @ServiceMethod]]
 1. ...
 
-# [[Debugging Metaworks Applications:  Debugging metaworks3]]
+# [[Debugging Metaworks Applications| Debugging metaworks3]]
