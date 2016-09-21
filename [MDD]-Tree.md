@@ -52,7 +52,7 @@ public class ProcessInstanceExplorerNode{
 
 ```
 
-And add as a field the object where you wish to locate it.
+And add the object as a field where you wish to locate it.
 
 ```
 
