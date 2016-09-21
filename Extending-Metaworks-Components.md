@@ -44,8 +44,12 @@ var com_abc_model_Model = function(objectId, className){
 아래의 derivedModel 은 자신의 ejs와 ejs.js 가 없어도 Model 이 가진 Model.ejs 와 Model.ejs.js 까지 상속 받게 된다. 즉, UI를 모두 상속 받는다.
 ```
 class DerivedModel extends Model{
+  String field2;
+  public getField2(){ return field2;}
+  public setField2(String field2){ this.field2 = field2; }
 
 }
+```
 
 ## UI의 오버라이드
 
