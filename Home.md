@@ -34,3 +34,5 @@ Welcome to the metaworks wiki!
 1. [[Face|Annotation: @Face]]
 1. [[ServiceMethod|Annotation: @ServiceMethod]]
 1. ...
+
+# [[Debugging Metaworks Applications:  Debugging metaworks3]]
