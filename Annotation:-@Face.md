@@ -4,7 +4,7 @@ Face annotation provides rendering hints such as EJS (Embedded Java Script) temp
 
 ## Options
 
-* **ejsPath** is the relative url path for accessing EJB template (.ejs)
+* **ejsPath** is the relative url path for accessing EJS template (.ejs)
 
 		@Face(
 				ejsPath="dwr/metaworks/org/uengine/codi/mw3/model/IWorkItem.ejs",
