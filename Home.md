@@ -25,6 +25,7 @@ Welcome to the metaworks wiki!
 # 메타웍스의 기본
 1. [[메타웍스 컴포넌트 모델링과 상속, 오버라이딩|Extending Metaworks Components]]
 1. [[입력UI, 메서드의 호출 UI와 리턴 통한 UI출력|Service Method and Returning Objects to screen]]
+1. [[리턴값 변형 시키기 - Popup과 변형|리턴값 변형 시키기]]
 1. [[클라이언트 객체의 Wiring - AutowiredFromClient|AutowiredFromClient]]
 
 # 컴포넌트 통합 플랫폼으로 활용한 샘플
@@ -41,6 +42,9 @@ Welcome to the metaworks wiki!
 1. [[Face|Annotation: @Face]]
 1. [[ServiceMethod|Annotation: @ServiceMethod]]
 1. ...
+
+# 최적화
+1. [[서버로 전달되는 객체 사이즈의 최적화|Optimizing object size]]
 
 # 기타
 1. [[Debugging Metaworks Applications| Debugging metaworks3]]
