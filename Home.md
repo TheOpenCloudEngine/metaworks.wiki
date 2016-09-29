@@ -39,3 +39,6 @@ Welcome to the metaworks wiki!
 1. ...
 
 # [[Debugging Metaworks Applications| Debugging metaworks3]]
+
+# 기타
+1. [[다국어 처리| ]]
