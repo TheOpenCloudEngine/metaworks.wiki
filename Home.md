@@ -41,4 +41,4 @@ Welcome to the metaworks wiki!
 # [[Debugging Metaworks Applications| Debugging metaworks3]]
 
 # 기타
-1. [[다국어 처리| ]]
+1. [[다국어 처리| Internalization and message bundles]]
