@@ -87,3 +87,124 @@ public class Main {
 }
 
 ```
+
+
+# 캐스팅에 의한 리턴 객체의 위치 잡기
+
+메타웍스의 DDD 개념의 확장으로 리턴되는 객체의 위치는 객체 상속 구조상 가장 적절한 위치를 찾아가게 된다. 다음의 예제를 보자.
+
+## Main.java
+
+```
+package org.metaworks.example.navigation;
+
+public class Main {
+
+    Menu menu;
+		public Menu getMenu() {
+			return menu;
+		}
+		public void setMenu(Menu menu) {
+			this.menu = menu;
+		}
+
+	Content content;
+		public Content getContent() {
+			return content;
+		}
+		public void setContent(Content content) {
+			this.content = content;
+		}
+	
+	protected Main(){
+		setMenu(new Menu());
+		setContent(new Content());
+	}
+
+}
+
+```
+
+## Menu.java
+
+```
+package org.metaworks.example.navigation;
+
+public class Menu {
+    
+	protected Menu(){
+		Selection selection1 = new Selection();
+		selection1.setContentClassName("AContent");
+
+		Selection selection2 = new Selection();
+		selection2.setContentClassName("BContent");
+		
+		setSelections(new Selection[]{selection1, selection2});
+	}
+	
+	Selection[] selections;
+		public Selection[] getSelections() {
+			return selections;
+		}
+		public void setSelections(Selection[] selections) {
+			this.selections = selections;
+		}
+
+}
+```
+
+## Selection.java
+
+```
+package org.metaworks.example.navigation;
+
+import org.metaworks.annotation.Id;
+import org.metaworks.annotation.ServiceMethod;
+
+public class Selection {
+    String contentClassName;
+	@Id
+		public String getContentClassName() {
+			return contentClassName;
+		}
+		public void setContentClassName(String contentClassName) {
+			this.contentClassName = contentClassName;
+		}
+		
+	@ServiceMethod
+	public Content select() throws InstantiationException, IllegalAccessException, ClassNotFoundException{
+		return (Content) Class.forName("org.metaworks.example.navigation." + getContentClassName()).newInstance(); 
+	}
+	
+}
+```
+
+## AContent.java / BContent.java
+```
+package org.metaworks.example.navigation;
+
+public class AContent extends Content{
+    
+	protected AContent(){
+		setTitle("A content");
+		setHtml("Hello, this content is A");
+	}
+}
+
+
+
+
+
+package org.metaworks.example.navigation;
+
+public class BContent extends Content{
+    
+	protected BContent(){
+		setTitle("B content");
+		setHtml("Hello, this content is B");
+	}
+}
+```
+
+[실행 동영상](https://vimeo.com/34247347)
+[EJS 를 입힌 실행 동영상](https://vimeo.com/34247798)
