@@ -24,6 +24,7 @@ Welcome to the metaworks wiki!
 
 # 메타웍스의 기본
 1. [[메타웍스 컴포넌트 모델링과 상속, 오버라이딩|Extending Metaworks Components]]
+1. [[입력UI, 메서드의 호출 UI와 리턴 통한 UI출력|Service Method and Returning Objects to screen]]
 
 # 컴포넌트 통합 플랫폼으로 활용한 샘플
 1. [[Chart|메타웍스 컴포넌트 만들기]]
@@ -32,13 +33,14 @@ Welcome to the metaworks wiki!
 
 # MDD 기반 개발 플랫폼을 활용한 샘플
 1. [[Tree|[MDD] Tree]]
+1. [[기본 UI의 생성|Creating Default User Interfaces]]
+1. [[클라이언트 객체의 Wiring - AutowiredFromClient|AutowiredFromClient]]
 
 # 어노테이션 레퍼런스
 1. [[Face|Annotation: @Face]]
 1. [[ServiceMethod|Annotation: @ServiceMethod]]
 1. ...
 
-# [[Debugging Metaworks Applications| Debugging metaworks3]]
-
 # 기타
+1. [[Debugging Metaworks Applications| Debugging metaworks3]]
 1. [[다국어 처리| Internalization and message bundles]]
