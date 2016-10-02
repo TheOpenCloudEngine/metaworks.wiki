@@ -1,0 +1,44 @@
+# @AutowiredFromClient 의 payload option
+
+## 예제1 - 
+InstaceMonitorPanel 을 Autowire 해서 가져올 때, instanceId field 의 값만 서버로 가져온다.
+
+```
+package com.abc.activitytype.view;
+
+public class DataInputActivityView extends ActivityView {
+
+    @ServiceMethod(inContextMenu = true, target = ServiceMethod.TARGET_POPUP)//, where = "running")
+    public void showDetails(@AutowiredFromClient(payload="instanceId") InstanceMonitorPanel instanceMonitorPanel, @Payload("element")IElement element){
+        MetaworksRemoteService.wrapReturn(new ModalWindow(new Label("detail for " + getElement().getName() + " and the instanceId is " + instanceMonitorPanel.getInstanceId()), "title"));
+    }
+
+}
+
+```
+
+## 예제2 - RoleSelectorFace
+Canvas 의 내용을 가져올때 (Canvas 는 아주 무겁고 큰 데이터를 갖고 있다) Canvas.elementViewList 중에서 class가 RoleView 인것만 가져오는데, 가져온 RoleView 객체의 element.name 만 채워서 서버로 보낸다.
+
+```
+package org.uengine.kernel.face;
+
+public class RoleSelectorFace extends SelectBox implements Face <Role>{
+
+    @AutowiredFromClient(payload = "elementViewList[__className=='org.uengine.kernel.view.RoleView'].element.name")
+    public Canvas canvas;
+
+...
+
+    @ServiceMethod(inContextMenu = true)
+    public void loadOptions(@Payload("selected") String selected){
+
+        setValueToFace(Role.forName(selected));
+    }
+}
+
+```
+
+
+
+[관련구현](https://github.com/TheOpenCloudEngine/metaworks/commit/85960d992deb898b51797b86d642a594f4ce358f)
