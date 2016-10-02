@@ -9,7 +9,9 @@ package com.abc.activitytype.view;
 public class DataInputActivityView extends ActivityView {
 
     @ServiceMethod(inContextMenu = true, target = ServiceMethod.TARGET_POPUP)//, where = "running")
-    public void showDetails(@AutowiredFromClient(payload="instanceId") InstanceMonitorPanel instanceMonitorPanel, @Payload("element")IElement element){
+    public void showDetails(
+        @AutowiredFromClient(payload="instanceId") InstanceMonitorPanel instanceMonitorPanel, 
+        @Payload("element")IElement element){
         MetaworksRemoteService.wrapReturn(new ModalWindow(new Label("detail for " + getElement().getName() + " and the instanceId is " + instanceMonitorPanel.getInstanceId()), "title"));
     }
 
@@ -25,7 +27,9 @@ package org.uengine.kernel.face;
 
 public class RoleSelectorFace extends SelectBox implements Face <Role>{
 
-    @AutowiredFromClient(payload = "elementViewList[__className=='org.uengine.kernel.view.RoleView'].element.name")
+    @AutowiredFromClient(
+        payload = "elementViewList[__className=='org.uengine.kernel.view.RoleView'].element.name"
+    )
     public Canvas canvas;
 
 ...
