@@ -1,7 +1,7 @@
 # @AutowiredFromClient 의 payload option
 
 ## 예제1 - 
-InstaceMonitorPanel 을 Autowire 해서 가져올 때, instanceId field 의 값만 서버로 가져온다.
+InstaceMonitorPanel 을 Autowire 해서 가져올 때, InstaceMonitorPanel 내의 instanceId 의 값만 채워서 서버로 가져온다.
 
 ```
 package com.abc.activitytype.view;
@@ -18,7 +18,7 @@ public class DataInputActivityView extends ActivityView {
 ```
 
 ## 예제2 - RoleSelectorFace
-Canvas 의 내용을 가져올때 (Canvas 는 아주 무겁고 큰 데이터를 갖고 있다) Canvas.elementViewList 중에서 class가 RoleView 인것만 가져오는데, 가져온 RoleView 객체의 element.name 만 채워서 서버로 보낸다.
+Canvas 의 내용을 가져올때 (Canvas 는 아주 무겁고 큰 데이터를 갖고 있다) Canvas의 프로퍼티인 elementViewList Array (혹은 List) 값 중에서 class가 RoleView 인것만 가져오는데, 그중에서도 가져온 RoleView 객체의 element.name 만 채워서 서버로 보낸다.
 
 ```
 package org.uengine.kernel.face;
