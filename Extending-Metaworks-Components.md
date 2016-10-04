@@ -67,8 +67,8 @@ Face Helper 를 상속하려면 다음과 같이 metaworks 에서 정의해주�
 ```
 
 var com_abc_model_DerivedModel = function(objectId, className){
-};
-
-extend(com_abc_model_DerivedModel, "com.abc.model.Model");
+    com_abc_model_Model(objectId, className); //equals to super(objectId, className) in java
+}
+extend(com_abc_model_DerivedModel, "com_abc_model_Model");  //equals to extends in java
 
 ```
