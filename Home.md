@@ -49,3 +49,4 @@ Welcome to the metaworks wiki!
 # 기타
 1. [[Debugging Metaworks Applications| Debugging metaworks3]]
 1. [[다국어 처리| Internalization and message bundles]]
+1. [[자주 묻는 질문 FAQ|FAQ]]
