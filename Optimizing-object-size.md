@@ -43,6 +43,18 @@ public class RoleSelectorFace extends SelectBox implements Face <Role>{
 
 ```
 
+## 예제3 - UMF 에서 이전 액티비티만을 캔버스에서 이끌어 내기
+```
+        @AutowiredFromClient(
+               payload = "elementViewList[__className=='com.abc.activitytype.view.DataInputActivityView' && toEdge==value.fromEdge].element.outValue.name"
+        ) Canvas canvas,
 
+```
+혹은
+```
+        @AutowiredFromClient(
+                payload = "elementViewList[value.fromEdge.indexOf(toEdge) > -1].element"
+        ) Canvas canvas,
 
+```
 [관련구현](https://github.com/TheOpenCloudEngine/metaworks/commit/85960d992deb898b51797b86d642a594f4ce358f)
