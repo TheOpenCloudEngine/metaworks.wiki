@@ -43,7 +43,7 @@ public class RoleSelectorFace extends SelectBox implements Face <Role>{
 
 ```
 
-## 예제3 - UMF 에서 이전 액티비티만을 캔버스에서 이끌어 내기
+## 예제3 - UMF 에서 이전 액티비티만을 캔버스에 담기
 ```
         @AutowiredFromClient(
                payload = "elementViewList[__className=='com.abc.activitytype.view.DataInputActivityView' && toEdge==value.fromEdge].element.outValue.name"
