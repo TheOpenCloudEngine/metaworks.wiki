@@ -43,7 +43,14 @@ public class RoleSelectorFace extends SelectBox implements Face <Role>{
 
 ```
 
-## 예제3 - UMF 에서 이전 액티비티만을 캔버스에 담기
+## 예제3 - 하나 이상의 payload property 담기
+```
+public Object showProperty(@AutowiredFromClient(payload = {"id", "elementViewList[true].element.name"})
+                                   Canvas canvas
+    )
+```
+
+## 예제4 - UMF 에서 이전 액티비티만을 캔버스에 담기
 ```
         @AutowiredFromClient(
                payload = "elementViewList[__className=='com.abc.activitytype.view.DataInputActivityView' && toEdge==value.fromEdge].element.outValue.name"
