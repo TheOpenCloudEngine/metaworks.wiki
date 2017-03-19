@@ -48,6 +48,7 @@ Welcome to the metaworks wiki!
 
 # 최적화
 1. [[서버로 전달되는 객체 사이즈의 최적화|Optimizing object size]]
+1. [[브라우저로 내려갈 객체 사이즈의 최적화|Optimizing downloading object size]]
 
 # 기타
 1. [[Debugging Metaworks Applications| Debugging metaworks3]]
