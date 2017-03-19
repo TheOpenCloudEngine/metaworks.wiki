@@ -3,5 +3,5 @@
 ```
 TransactionContext.getThreadLocalInstance().isMW3FaceOptionEnabled(false)
 ```
-기본 옵션은 false 이지만, 상황마다 기본 값을 true 로 줄수도 있으므로, 가능한 face 옵션을 실행해야 하는 경우, true 로 지정하는 것 또한 명시적으로 주는 것이 좋다.
+기본 옵션은 true 이지만, 상황마다 기본 값을 true 로 줄수도 있으므로, 가능한 face 옵션을 실행해야 하는 경우, true 로 지정하는 것 또한 명시적으로 주는 것이 좋다.
 사례) https://github.com/TheOpenCloudEngine/essencia/commit/79d6822b37ff015488fc9f6c22a40a2eabde3d6b
