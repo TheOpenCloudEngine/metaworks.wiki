@@ -49,6 +49,7 @@ Welcome to the metaworks wiki!
 # 최적화
 1. [[서버로 전달되는 객체 사이즈의 최적화|Optimizing object size]]
 1. [[브라우저로 내려갈 객체 사이즈의 최적화|Optimizing downloading object size]]
+1. [[로직을 자바스크립트로 구현하여 성능을 높히기|Client Side ServiceMethod]]
 
 # 기타
 1. [[Debugging Metaworks Applications| Debugging metaworks3]]
